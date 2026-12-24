@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+report.html
+summary.json
+grades-export.csv
